@@ -1,0 +1,1 @@
+(json: 'JSON', *, count: 'Optional[CountMethod]' = None, returning: 'ReturnMethod' = <ReturnMethod.representation: 'representation'>, ignore_duplicates: 'bool' = False, on_conflict: 'str' = '', default_to_null: 'bool' = True) -> 'SyncQueryRequestBuilder'

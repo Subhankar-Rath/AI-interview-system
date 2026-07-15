@@ -1,0 +1,242 @@
+// Mock data for the platform
+export const mockCandidates = [
+  {
+    id: 'c1',
+    name: 'Arjun Mehta',
+    email: 'arjun.mehta@example.com',
+    avatar: null,
+    role: 'Frontend Developer',
+    totalInterviews: 4,
+    averageScore: 87,
+    skills: ['React', 'TypeScript', 'CSS', 'Redux', 'Next.js'],
+    interviews: [
+      {
+        id: 'i1',
+        role: 'Frontend Developer',
+        date: '2025-03-10',
+        duration: '45 min',
+        overallScore: 92,
+        scores: { eyeContact: 88, communication: 90, technicalDepth: 95, confidence: 91, vocabulary: 87, problemSolving: 88 },
+        strengths: ['React component optimization', 'State management', 'Clear communication'],
+        improvements: ['System design depth', 'Database knowledge'],
+      },
+      {
+        id: 'i2',
+        role: 'Full Stack Developer',
+        date: '2025-03-05',
+        duration: '52 min',
+        overallScore: 85,
+        scores: { eyeContact: 82, communication: 86, technicalDepth: 85, confidence: 84, vocabulary: 83, problemSolving: 86 },
+        strengths: ['Problem solving approach', 'Frontend expertise'],
+        improvements: ['Backend architecture', 'Database design'],
+      },
+    ],
+  },
+  {
+    id: 'c2',
+    name: 'Priya Sharma',
+    email: 'priya.sharma@example.com',
+    avatar: null,
+    role: 'Data Scientist',
+    totalInterviews: 3,
+    averageScore: 91,
+    skills: ['Python', 'Machine Learning', 'TensorFlow', 'SQL', 'Statistics'],
+    interviews: [
+      {
+        id: 'i3',
+        role: 'Data Scientist',
+        date: '2025-03-12',
+        duration: '48 min',
+        overallScore: 94,
+        scores: { eyeContact: 90, communication: 93, technicalDepth: 97, confidence: 92, vocabulary: 91, problemSolving: 95 },
+        strengths: ['Statistical analysis', 'ML model explanation', 'Python proficiency'],
+        improvements: ['Cloud deployment', 'Real-time data processing'],
+      },
+    ],
+  },
+  {
+    id: 'c3',
+    name: 'Rohan Singh',
+    email: 'rohan.singh@example.com',
+    avatar: null,
+    role: 'Backend Developer',
+    totalInterviews: 5,
+    averageScore: 83,
+    skills: ['Node.js', 'Python', 'PostgreSQL', 'Redis', 'Docker'],
+    interviews: [
+      {
+        id: 'i4',
+        role: 'Backend Developer',
+        date: '2025-03-08',
+        duration: '55 min',
+        overallScore: 88,
+        scores: { eyeContact: 82, communication: 84, technicalDepth: 93, confidence: 85, vocabulary: 80, problemSolving: 90 },
+        strengths: ['System design', 'Database optimization', 'API design'],
+        improvements: ['Communication clarity', 'Frontend knowledge'],
+      },
+    ],
+  },
+  {
+    id: 'c4',
+    name: 'Neha Patel',
+    email: 'neha.patel@example.com',
+    avatar: null,
+    role: 'UI Engineer',
+    totalInterviews: 2,
+    averageScore: 79,
+    skills: ['React', 'Figma', 'CSS Animations', 'Accessibility', 'Storybook'],
+    interviews: [
+      {
+        id: 'i5',
+        role: 'UI Engineer',
+        date: '2025-03-11',
+        duration: '40 min',
+        overallScore: 82,
+        scores: { eyeContact: 85, communication: 82, technicalDepth: 78, confidence: 80, vocabulary: 84, problemSolving: 76 },
+        strengths: ['Design system knowledge', 'Accessibility expertise', 'CSS mastery'],
+        improvements: ['State management', 'Testing practices'],
+      },
+    ],
+  },
+  {
+    id: 'c5',
+    name: 'Karthik Nair',
+    email: 'karthik.nair@example.com',
+    avatar: null,
+    role: 'Full Stack Developer',
+    totalInterviews: 6,
+    averageScore: 89,
+    skills: ['React', 'Node.js', 'MongoDB', 'GraphQL', 'AWS'],
+    interviews: [
+      {
+        id: 'i6',
+        role: 'Full Stack Developer',
+        date: '2025-03-13',
+        duration: '60 min',
+        overallScore: 91,
+        scores: { eyeContact: 88, communication: 90, technicalDepth: 93, confidence: 89, vocabulary: 88, problemSolving: 92 },
+        strengths: ['Full stack knowledge', 'System architecture', 'Cloud deployment'],
+        improvements: ['Microservices patterns', 'Performance optimization'],
+      },
+    ],
+  },
+  {
+    id: 'c6',
+    name: 'Ananya Iyer',
+    email: 'ananya.iyer@example.com',
+    avatar: null,
+    role: 'Frontend Developer',
+    totalInterviews: 3,
+    averageScore: 76,
+    skills: ['Vue.js', 'React', 'JavaScript', 'SASS', 'Webpack'],
+    interviews: [
+      {
+        id: 'i7',
+        role: 'Frontend Developer',
+        date: '2025-03-09',
+        duration: '42 min',
+        overallScore: 78,
+        scores: { eyeContact: 75, communication: 77, technicalDepth: 79, confidence: 72, vocabulary: 78, problemSolving: 74 },
+        strengths: ['Vue.js expertise', 'CSS skills', 'Attention to detail'],
+        improvements: ['Confidence building', 'React knowledge', 'Problem-solving speed'],
+      },
+    ],
+  },
+];
+
+export const interviewRoles = [
+  { id: 'frontend', label: 'Frontend Developer', icon: '⚛️', skills: ['React', 'HTML', 'CSS', 'JavaScript', 'TypeScript'] },
+  { id: 'backend', label: 'Backend Developer', icon: '⚙️', skills: ['Node.js', 'Python', 'Java', 'SQL', 'APIs'] },
+  { id: 'fullstack', label: 'Full Stack Developer', icon: '🚀', skills: ['React', 'Node.js', 'Databases', 'DevOps'] },
+  { id: 'data', label: 'Data Scientist', icon: '📊', skills: ['Python', 'ML', 'Statistics', 'SQL', 'TensorFlow'] },
+  { id: 'ui', label: 'UI Engineer', icon: '🎨', skills: ['Figma', 'CSS', 'React', 'Accessibility', 'Design Systems'] },
+  { id: 'devops', label: 'DevOps Engineer', icon: '🛠️', skills: ['Docker', 'Kubernetes', 'CI/CD', 'AWS', 'Terraform'] },
+  { id: 'mobile', label: 'Mobile Developer', icon: '📱', skills: ['React Native', 'Swift', 'Kotlin', 'Flutter'] },
+  { id: 'ml', label: 'ML Engineer', icon: '🤖', skills: ['PyTorch', 'TensorFlow', 'MLOps', 'Python', 'Cloud ML'] },
+];
+
+export const mockInterviewQuestions = {
+  frontend: [
+    "Tell me about yourself and your experience with frontend development.",
+    "Explain the concept of Virtual DOM in React and how it improves performance.",
+    "What are React hooks? Can you explain useState and useEffect with examples?",
+    "How do you handle state management in large React applications?",
+    "Explain CSS Box Model and the difference between margin and padding.",
+    "What is event bubbling and how would you stop it?",
+    "Describe your experience with responsive design and CSS frameworks.",
+    "How do you optimize a React application for performance?",
+    "What is the difference between controlled and uncontrolled components?",
+    "Tell me about a challenging frontend problem you solved recently.",
+  ],
+  backend: [
+    "Describe your experience with backend development and the languages you use.",
+    "Explain RESTful API design principles.",
+    "How do you handle database optimization and query performance?",
+    "What is the difference between SQL and NoSQL databases?",
+    "Explain microservices architecture and its benefits.",
+    "How do you handle authentication and authorization in your APIs?",
+    "Describe how you would design a scalable backend system.",
+    "What caching strategies have you used in production?",
+    "How do you handle error handling and logging in your backend?",
+    "Tell me about a production issue you debugged and resolved.",
+  ],
+  fullstack: [
+    "Walk me through your full-stack development experience.",
+    "How do you decide when to put logic on the frontend vs backend?",
+    "Describe your experience with databases and ORM frameworks.",
+    "How do you handle real-time features in web applications?",
+    "Explain how you would architect a scalable web application.",
+    "What CI/CD practices do you follow?",
+    "How do you ensure security in your full-stack applications?",
+    "Describe your experience with cloud platforms.",
+    "How do you handle API versioning?",
+    "Tell me about a complex full-stack feature you implemented.",
+  ],
+};
+
+export const generateMockFeedback = (role, duration) => {
+  const scores = {
+    eyeContact: Math.floor(Math.random() * 20) + 75,
+    communication: Math.floor(Math.random() * 20) + 72,
+    technicalDepth: Math.floor(Math.random() * 25) + 70,
+    confidence: Math.floor(Math.random() * 20) + 73,
+    vocabulary: Math.floor(Math.random() * 20) + 74,
+    problemSolving: Math.floor(Math.random() * 20) + 71,
+  };
+
+  const overallScore = Math.floor(
+    Object.values(scores).reduce((a, b) => a + b, 0) / Object.keys(scores).length
+  );
+
+  return {
+    id: `session-${Date.now()}`,
+    role,
+    date: new Date().toISOString().split('T')[0],
+    duration: `${duration} min`,
+    overallScore,
+    scores,
+    strengths: [
+      'Clear and articulate communication',
+      'Strong technical foundation',
+      'Good problem decomposition skills',
+    ],
+    improvements: [
+      'Dive deeper into system design concepts',
+      'Improve eye contact during explanations',
+      'Practice explaining complex topics concisely',
+    ],
+    recommendedRoles: [
+      { role: 'Frontend Developer', match: 88 },
+      { role: 'Full Stack Developer', match: 82 },
+      { role: 'UI Engineer', match: 79 },
+    ],
+    skillBreakdown: [
+      { skill: 'React Knowledge', score: scores.technicalDepth },
+      { skill: 'System Design', score: Math.floor(scores.problemSolving * 0.9) },
+      { skill: 'Communication', score: scores.communication },
+      { skill: 'Problem Solving', score: scores.problemSolving },
+      { skill: 'Code Quality', score: Math.floor(scores.technicalDepth * 0.95) },
+    ],
+    roleFit: Math.floor(overallScore * 0.95),
+  };
+};
